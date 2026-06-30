@@ -1,0 +1,16 @@
+# ESP-IDF build output
+build/
+cmake-build/
+*.log
+*.bin
+*.elf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+*.db
+
+# VS Code settings
+.vscode/
